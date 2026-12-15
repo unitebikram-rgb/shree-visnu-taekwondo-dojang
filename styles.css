@@ -378,6 +378,13 @@ main {
   color: var(--muted);
 }
 
+.schedule-note {
+  margin: -4px 0 14px;
+  color: var(--gold);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
 .coach-section {
   display: grid;
   grid-template-columns: minmax(280px, 0.72fr) minmax(0, 1.28fr);
@@ -435,6 +442,12 @@ main {
   margin: 18px 0;
   color: var(--text);
   line-height: 1.6;
+}
+
+.coach-achievements {
+  margin: 14px 0 0;
+  color: #dbe7f5;
+  line-height: 1.65;
 }
 
 .coach-copy blockquote {
