@@ -65,13 +65,13 @@ if (trialForm && formStatus && !trialForm.dataset.bound) {
       });
 
       trialForm.reset();
-      formStatus.textContent = "Success! We will contact you soon.";
+      formStatus.textContent = "Success! We received your class inquiry.";
     } catch (error) {
       console.error("Error submitting trial request:", error);
       formStatus.textContent = "Error submitting. Please try again.";
     } finally {
       submitButton.disabled = false;
-      submitButton.textContent = "Book Free Trial";
+      submitButton.textContent = "Send Class Inquiry";
     }
   });
 }

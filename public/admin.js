@@ -79,12 +79,18 @@ async function loadInquiries() {
 
     const table = document.createElement("table");
     table.className = "inquiry-table";
+    const caption = document.createElement("caption");
+    caption.className = "sr-only";
+    caption.textContent = "Trial class inquiries";
+    table.appendChild(caption);
+
     const tableHead = document.createElement("thead");
     const headerRow = document.createElement("tr");
 
     for (const heading of ["Student", "Contact", "Program", "Date", "Action"]) {
       const cell = document.createElement("th");
       cell.textContent = heading;
+      cell.scope = "col";
       if (heading === "Action") cell.className = "action-column";
       headerRow.appendChild(cell);
     }
@@ -118,7 +124,10 @@ async function loadInquiries() {
       deleteButton.type = "button";
       deleteButton.className = "inquiry-delete";
       deleteButton.textContent = "Delete";
-      deleteButton.setAttribute("aria-label", "Delete inquiry");
+      deleteButton.setAttribute(
+        "aria-label",
+        `Delete inquiry for ${String(data.studentName ?? "student")}`,
+      );
       deleteButton.addEventListener("click", () =>
         deleteInquiry(inquiry.id, deleteButton),
       );

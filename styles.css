@@ -66,6 +66,22 @@ body {
   gap: 14px;
 }
 
+.brand-logo {
+  width: 60px;
+  height: 60px;
+  flex: 0 0 60px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+}
+
+.brand-name {
+  font-size: clamp(1.15rem, 2vw, 1.65rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
 .brand-mark {
   position: relative;
   display: grid;
@@ -151,7 +167,7 @@ main {
   padding: 10px 0 24px;
 }
 
-.hero-copy h2 {
+.hero-copy h1 {
   font-size: clamp(2.2rem, 4vw, 4rem);
   line-height: 1.08;
   max-width: 620px;
@@ -203,32 +219,21 @@ main {
   transform: translateY(-1px);
 }
 
-.hero-stats {
-  list-style: none;
+.hero-highlights {
   display: flex;
   flex-wrap: wrap;
-  gap: 18px;
-  padding: 0;
+  gap: 10px;
   margin: 26px 0 0;
 }
 
-.hero-stats li {
-  min-width: 120px;
-  padding: 16px 18px;
+.hero-highlights span {
+  padding: 10px 14px;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 999px;
   background: rgba(255,255,255,0.02);
-}
-
-.hero-stats strong {
-  display: block;
-  font-size: 1.7rem;
-}
-
-.hero-stats span {
-  display: block;
   color: var(--muted);
-  margin-top: 6px;
+  font-size: 0.82rem;
+  font-weight: 700;
 }
 
 .hero-panel {
@@ -373,6 +378,76 @@ main {
   color: var(--muted);
 }
 
+.coach-section {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.72fr) minmax(0, 1.28fr);
+  gap: 24px;
+  margin-bottom: 20px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: linear-gradient(135deg, rgba(13, 77, 183, 0.14), rgba(13, 22, 34, 0.88));
+}
+
+.coach-photo {
+  min-height: 420px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #07131d;
+}
+
+.coach-photo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 18%;
+  filter: saturate(0.92) contrast(1.04);
+}
+
+.coach-copy {
+  align-self: center;
+  padding: 18px 22px 18px 8px;
+}
+
+.coach-copy h2 {
+  margin: 4px 0 8px;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+.coach-rank {
+  margin-bottom: 16px;
+  color: var(--gold);
+  font-weight: 800;
+}
+
+.coach-copy > p:not(.eyebrow):not(.coach-rank) {
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.coach-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 18px;
+  padding-left: 18px;
+  margin: 18px 0;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.coach-copy blockquote {
+  margin: 20px 0 0;
+  padding: 16px 18px;
+  border-left: 3px solid var(--gold);
+  background: rgba(255, 255, 255, 0.025);
+  color: #dbe7f5;
+  line-height: 1.65;
+  font-family: Georgia, serif;
+  font-size: 1.05rem;
+}
+
 .belt-section {
   padding-top: 18px;
 }
@@ -386,6 +461,15 @@ main {
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 20px;
   background: linear-gradient(135deg, rgba(17, 31, 43, 0.9), rgba(10, 24, 35, 0.82));
+}
+
+.belt-logo {
+  width: 56px;
+  height: 56px;
+  flex: 0 0 56px;
+  border-radius: 50%;
+  background: #fff;
+  object-fit: contain;
 }
 
 .crest-badge {
@@ -410,7 +494,9 @@ main {
 .belt-card {
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
   min-height: 148px;
   padding: 18px 14px;
   border-radius: 18px;
@@ -426,6 +512,25 @@ main {
   font-size: 1rem;
 }
 
+.belt-card .split-label {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.belt-card .split-label span {
+  display: block;
+  width: 100%;
+  text-align: center;
+  color: #08141a;
+}
+
+.belt-card .split-label.dark-half span:last-child {
+  color: #fff;
+}
+
 .belt-card span {
   opacity: 0.9;
   font-size: 0.72rem;
@@ -439,6 +544,13 @@ main {
 .belt-card.blue { background: linear-gradient(135deg, #0d5ce0, #0c2e83); }
 .belt-card.red { background: linear-gradient(135deg, #df4848, #b61b1f); }
 .belt-card.black { background: linear-gradient(135deg, #e6ebf2, #4d5563); }
+
+.belt-card.second-dan {
+  background: linear-gradient(135deg, #18212b, #05080c);
+  color: #fff;
+  border: 2px solid rgba(248, 211, 94, 0.68);
+  box-shadow: inset 0 0 0 2px rgba(255,255,255,0.08), 0 12px 28px rgba(0,0,0,0.28);
+}
 
 .belt-card.half-yellow-green {
   background: linear-gradient(90deg, #f1d146 50%, #1c9d58 50%);
@@ -477,6 +589,18 @@ main {
   color: var(--muted);
   font-size: 0.95rem;
   line-height: 1.6;
+}
+
+.trial-intro a,
+.location-line {
+  color: var(--text);
+}
+
+.location-line {
+  max-width: 440px;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  line-height: 1.5;
 }
 
 .trial-form {
@@ -561,6 +685,12 @@ main {
   flex-direction: column;
   gap: 14px;
   width: min(100%, 380px);
+}
+
+.admin-login-form label {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 700;
 }
 
 .admin-login-form input {
@@ -669,6 +799,18 @@ main {
   margin-top: 40px;
 }
 
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  padding: 22px clamp(24px, 4vw, 48px);
+  border-top: 1px solid var(--line);
+  background: rgba(5, 13, 20, 0.72);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
 @media (max-width: 1024px) {
   .belt-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -678,7 +820,8 @@ main {
 @media (max-width: 860px) {
   .hero,
   .info-row,
-  .schedule-grid {
+  .schedule-grid,
+  .coach-section {
     grid-template-columns: 1fr;
   }
 
@@ -738,6 +881,16 @@ main {
     flex-basis: 48px;
   }
 
+  .brand-logo {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+  }
+
+  .brand-name {
+    font-size: clamp(1.05rem, 5vw, 1.25rem);
+  }
+
   .crest-center {
     font-size: 0.72rem;
   }
@@ -756,7 +909,7 @@ main {
     padding: 4px 0 18px;
   }
 
-  .hero-copy h2 {
+  .hero-copy h1 {
     font-size: clamp(2rem, 9vw, 2.7rem);
   }
 
@@ -764,14 +917,8 @@ main {
     font-size: 1rem;
   }
 
-  .hero-stats {
+  .hero-highlights {
     gap: 8px;
-  }
-
-  .hero-stats li {
-    flex: 1 1 30%;
-    min-width: 88px;
-    padding: 12px;
   }
 
   .mini-grid {
@@ -820,6 +967,27 @@ main {
     width: 50px;
     height: 50px;
     flex-basis: 50px;
+  }
+
+  .coach-section {
+    gap: 14px;
+    padding: 12px;
+  }
+
+  .coach-photo {
+    min-height: 360px;
+  }
+
+  .coach-copy {
+    padding: 12px 8px 8px;
+  }
+
+  .coach-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .coach-copy blockquote {
+    font-size: 0.95rem;
   }
 
   .belt-grid {
@@ -871,5 +1039,10 @@ main {
 
   .admin-back-link {
     margin-top: 24px;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }

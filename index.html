@@ -6,7 +6,7 @@
     <title>Shree Visnu Taekwondo Dojang</title>
     <meta
       name="description"
-      content="Shree Visnu Taekwondo Dojang management and class portal concept for a real-world martial arts club."
+      content="Join Taekwondo classes at Shree Visnu Taekwondo Dojang in Shanishchare, Morang. Morning, evening, and online training available."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,12 +20,16 @@
     <div class="page-shell">
       <header class="topbar">
         <div class="brand-wrap">
-          <div class="brand-mark" aria-label="Shree Visnu Taekwondo crest">
-            <span class="crest-center">SV</span>
-          </div>
+          <img
+            class="brand-logo"
+            src="/assets/dojang-logo.png"
+            alt="Shree Visnu Taekwondo Dojang logo"
+            width="60"
+            height="60"
+          />
           <div>
             <p class="eyebrow">Martial Arts Club</p>
-            <h1>Shree Visnu Taekwondo Dojang</h1>
+            <p class="brand-name">Shree Visnu Taekwondo Dojang</p>
           </div>
         </div>
 
@@ -33,51 +37,53 @@
           <a href="#about">About</a>
           <a href="#schedule">Schedule</a>
           <a href="#belt">Belt Path</a>
+          <a href="#coach">Coach</a>
           <a href="#contact">Contact</a>
-          <a href="/public/admin.html">Coach Login</a>
+          <a href="/admin.html">Coach Login</a>
         </nav>
       </header>
 
       <main>
         <section class="hero">
           <div class="hero-copy">
-            <p class="eyebrow accent">Real dojang website concept</p>
-            <h2>Discipline, confidence, and training for every age.</h2>
+              <p class="eyebrow accent">Est. 2081 BS · Morang, Nepal</p>
+              <h1>Train strong. Live with discipline.</h1>
             <p class="lead">
-              A community-focused Taekwondo hub built for class schedules, belt progression,
-              daily training updates, and parent-friendly communication.
+                Learn Taekwondo under 3rd Dan Kukkiwon Black Belt Head Coach
+                Bikram Majhi through structured Poomsae, Kyorugi, self-defense,
+                fitness, and character development training.
             </p>
             <div class="cta-row">
               <a class="primary-btn" href="#schedule">View schedule</a>
               <a class="secondary-btn" href="#contact">Join the dojang</a>
             </div>
-            <ul class="hero-stats">
-              <li><strong>4+</strong><span>Training groups</span></li>
-              <li><strong>10</strong><span>Belt levels</span></li>
-              <li><strong>100%</strong><span>Community focus</span></li>
-            </ul>
+            <div class="hero-highlights" aria-label="Training benefits">
+              <span>Discipline</span>
+              <span>Confidence</span>
+              <span>Fitness</span>
+            </div>
           </div>
 
           <div class="hero-panel">
             <div class="panel-card">
-              <p class="eyebrow">This week</p>
-              <h3>Class overview</h3>
+              <p class="eyebrow">Training programs</p>
+                <h3>Find your class</h3>
               <div class="mini-grid">
                 <div>
-                  <span>Kids</span>
-                  <strong>Mon</strong>
+                  <span>Online</span>
+                  <strong>Daily</strong>
                 </div>
                 <div>
-                  <span>Teens</span>
-                  <strong>Tue</strong>
+                  <span>Time</span>
+                  <strong>7:00 PM</strong>
                 </div>
                 <div>
-                  <span>Adults</span>
-                  <strong>Wed</strong>
+                  <span>Duration</span>
+                  <strong>1 Hour</strong>
                 </div>
                 <div>
-                  <span>Sparring</span>
-                  <strong>Fri</strong>
+                  <span>Coach</span>
+                  <strong>Bikram</strong>
                 </div>
               </div>
             </div>
@@ -86,19 +92,20 @@
 
         <section id="about" class="info-row">
           <article class="info-card">
-            <p class="eyebrow">Why this matters</p>
-            <h3>Built for real community growth.</h3>
+            <p class="eyebrow">Our mission</p>
+            <h3>Building strong bodies and disciplined minds.</h3>
             <p>
-              This concept supports class schedules, membership information, belt progress, and
-              a more professional digital identity for the dojang.
+              We develop technically skilled athletes and responsible individuals
+              through youth development, competition preparation, fitness, and
+              respectful self-defense training in Pathari Shanishchare Municipality.
             </p>
           </article>
           <article class="info-card">
-            <p class="eyebrow">Core features</p>
+            <p class="eyebrow">What you can expect</p>
             <ul class="feature-list">
-              <li>Student tracking and belt progress</li>
-              <li>Attendance and class schedule</li>
-              <li>Coach and club profile presentation</li>
+              <li>Age-appropriate instruction</li>
+              <li>Clear belt progression</li>
+              <li>A respectful training environment</li>
             </ul>
           </article>
         </section>
@@ -111,43 +118,65 @@
             </div>
             <div class="filter-group" role="group" aria-label="Filter classes by group">
               <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
-              <button class="filter-btn" type="button" data-filter="kids" aria-pressed="false">Kids</button>
-              <button class="filter-btn" type="button" data-filter="teens" aria-pressed="false">Teens</button>
-              <button class="filter-btn" type="button" data-filter="adults" aria-pressed="false">Adults</button>
-              <button class="filter-btn" type="button" data-filter="sparring" aria-pressed="false">Sparring</button>
+              <button class="filter-btn" type="button" data-filter="morning" aria-pressed="false">Morning</button>
+              <button class="filter-btn" type="button" data-filter="evening" aria-pressed="false">Evening</button>
+              <button class="filter-btn" type="button" data-filter="online" aria-pressed="false">Online</button>
             </div>
           </div>
 
           <div class="schedule-grid">
-            <article class="schedule-card" data-group="kids">
-              <div class="time-box">Mon</div>
+            <article class="schedule-card" data-group="morning">
+              <div class="time-box">6 AM</div>
               <div>
-                <h4>Kids Taekwondo</h4>
-                <p>5:30 PM - 6:30 PM</p>
+                <h4>Morning Training</h4>
+                <p>Shree Buddha Secondary School, Sombare, Ward 8</p>
               </div>
             </article>
-            <article class="schedule-card" data-group="teens">
-              <div class="time-box">Tue</div>
+            <article class="schedule-card" data-group="evening">
+              <div class="time-box">4 PM</div>
               <div>
-                <h4>Teen Fundamentals</h4>
-                <p>6:00 PM - 7:00 PM</p>
+                <h4>Evening Training</h4>
+                <p>Football ground behind Bhagirath Secondary School, Ward 4</p>
               </div>
             </article>
-            <article class="schedule-card" data-group="adults">
-              <div class="time-box">Wed</div>
+            <article class="schedule-card" data-group="online">
+              <div class="time-box">7 PM</div>
               <div>
-                <h4>Adults Basics</h4>
+                <h4>Live Online Training</h4>
                 <p>7:00 PM - 8:00 PM</p>
               </div>
             </article>
-            <article class="schedule-card" data-group="sparring">
-              <div class="time-box">Fri</div>
-              <div>
-                <h4>Sparring & Fitness</h4>
-                <p>6:30 PM - 7:30 PM</p>
-              </div>
-            </article>
           </div>
+        </section>
+
+        <section id="coach" class="coach-section">
+          <div class="coach-photo">
+            <img
+              src="/assets/coach-bikram-majhi.jpg"
+              alt="Head Coach Bikram Majhi"
+              loading="lazy"
+            />
+          </div>
+          <article class="coach-copy">
+            <p class="eyebrow accent">Head Coach &amp; President</p>
+            <h2>Bikram Majhi</h2>
+            <p class="coach-rank">3rd Dan Kukkiwon Black Belt</p>
+            <p>
+              Bikram Majhi leads Shree Visnu Taekwondo Dojang with a focus on
+              technical skill, confidence, discipline, respect, and responsible
+              self-defense. Training activities began around 2020.
+            </p>
+            <ul class="coach-facts">
+              <li>Taekwondo fundamentals and basic techniques</li>
+              <li>Poomsae, Kyorugi, and competition preparation</li>
+              <li>Certified association and referee examination experience</li>
+              <li>Youth development and character training</li>
+            </ul>
+            <blockquote>
+              “Building Strong Bodies, Disciplined Minds, and Responsible
+              Champions Through Taekwondo.”
+            </blockquote>
+          </article>
         </section>
 
         <section id="belt" class="panel-section belt-section">
@@ -159,9 +188,13 @@
           </div>
 
           <div class="belt-banner">
-            <div class="crest-badge" aria-hidden="true">
-              <span>SV</span>
-            </div>
+            <img
+              class="belt-logo"
+              src="/assets/dojang-logo.png"
+              alt=""
+              width="56"
+              height="56"
+            />
             <div>
               <p class="eyebrow accent">Traditional pathway</p>
               <h3>From white belt to black belt</h3>
@@ -169,25 +202,47 @@
           </div>
 
           <div class="belt-grid">
-            <div class="belt-card white"><span>White</span><strong>Fundamentals</strong></div>
-            <div class="belt-card yellow"><span>Yellow</span><strong>Basics</strong></div>
-            <div class="belt-card half-yellow-green"><span>Yellow + Green</span><strong>Transition</strong></div>
-            <div class="belt-card green"><span>Green</span><strong>Technique</strong></div>
-            <div class="belt-card half-green-blue"><span>Green + Blue</span><strong>Growth</strong></div>
-            <div class="belt-card blue"><span>Blue</span><strong>Control</strong></div>
-            <div class="belt-card half-blue-red"><span>Blue + Red</span><strong>Power</strong></div>
-            <div class="belt-card red"><span>Red</span><strong>Intensity</strong></div>
-            <div class="belt-card half-red-black"><span>Red + Black</span><strong>Final Stage</strong></div>
-            <div class="belt-card black"><span>Black</span><strong>Mastery</strong></div>
+            <div class="belt-card white"><span>White Belt</span><strong>Fundamentals</strong></div>
+            <div class="belt-card yellow"><span>Yellow Belt</span><strong>Basics</strong></div>
+            <div class="belt-card half-yellow-green">
+              <div class="split-label" aria-label="Yellow and green belt"><span>Yellow</span><span>Green</span></div>
+              <strong>Transition</strong>
+            </div>
+            <div class="belt-card green"><span>Green Belt</span><strong>Technique</strong></div>
+            <div class="belt-card half-green-blue">
+              <div class="split-label" aria-label="Green and blue belt"><span>Green</span><span>Blue</span></div>
+              <strong>Growth</strong>
+            </div>
+            <div class="belt-card blue"><span>Blue Belt</span><strong>Control</strong></div>
+            <div class="belt-card half-blue-red">
+              <div class="split-label" aria-label="Blue and red belt"><span>Blue</span><span>Red</span></div>
+              <strong>Power</strong>
+            </div>
+            <div class="belt-card red"><span>Red Belt</span><strong>Intensity</strong></div>
+            <div class="belt-card half-red-black">
+              <div class="split-label dark-half" aria-label="Red and black belt"><span>Red</span><span>Black</span></div>
+              <strong>Final Stage</strong>
+            </div>
+            <div class="belt-card black"><span>Black Belt</span><strong>1st Dan</strong></div>
+            <div class="belt-card second-dan"><span>Black Belt</span><strong>2nd Dan</strong></div>
           </div>
         </section>
 
         <section id="contact" class="cta-banner">
           <div>
             <p class="eyebrow accent">Train with us</p>
-            <h3>Ready to join the next class?</h3>
+            <h3>Choose morning, evening, or online training.</h3>
             <p class="trial-intro">
-              Fill out this quick form to book a free trial class at Shree Visnu Taekwondo Dojang.
+              Call or WhatsApp
+              <a href="tel:+9779800962616">9800962616</a>
+              (<a href="https://wa.me/9779800962616" target="_blank" rel="noopener noreferrer">WhatsApp</a>),
+              or email
+              <a href="mailto:bikrammajhi777777@gmail.com">bikrammajhi777777@gmail.com</a>.
+            </p>
+            <p class="location-line">
+              Morning: 6:00–7:00 AM · Sombare, Ward 8<br />
+              Evening: 4:00–5:00 PM · Behind Bhagirath Secondary School, Ward 4<br />
+              Online: 7:00–8:00 PM
             </p>
           </div>
           <form id="trial-form" class="trial-form">
@@ -201,7 +256,7 @@
               required
             />
 
-            <label class="sr-only" for="parent-contact">Parent or guardian phone number or email</label>
+            <label class="sr-only" for="parent-contact">Parent, guardian, or student phone number or email</label>
             <input
               type="text"
               id="parent-contact"
@@ -213,19 +268,22 @@
             <label class="sr-only" for="age-group">Choose a class</label>
             <select id="age-group" name="ageGroup" required>
               <option value="" disabled selected>Select a class</option>
-              <option value="kids">Kids Taekwondo</option>
-              <option value="teens">Teen Fundamentals</option>
-              <option value="adults">Adults Basics</option>
-              <option value="sparring">Sparring &amp; Fitness</option>
+              <option value="morning">Morning Training - Ward 8</option>
+              <option value="evening">Evening Training - Ward 4</option>
+              <option value="online">Live Online Training - 7 PM</option>
             </select>
 
-            <button type="submit" class="primary-btn">Book Free Trial</button>
+            <button type="submit" class="primary-btn">Send Class Inquiry</button>
             <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
           </form>
         </section>
       </main>
+      <footer class="site-footer">
+        <p>Shree Visnu Taekwondo Dojang</p>
+        <p>Discipline. Respect. Excellence.</p>
+      </footer>
     </div>
 
-    <script type="module" src="public/script.js?v=20261115-submit-guard"></script>
+    <script type="module" src="/public/script.js?v=20261215-submit-guard"></script>
   </body>
 </html>
